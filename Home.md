@@ -30,3 +30,5 @@
 * extract zip to C:\appd\machine_agent
 * cd C:\appd\machine_agent
 * ./InstallService.vbs
+* edit C:\appd\machine_agent\conf\controller-info.xml
+* edit C:\appd\machine_agent\monitors\analytics-agent\monitor.xml (set <enabled>true</enabled>)

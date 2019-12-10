@@ -21,3 +21,5 @@
 
 # Extract Machine Agent
 * extract zip to C:\appd\machine_agent
+* cd C:\appd\machine_agent
+* ./InstallService.vbs

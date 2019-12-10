@@ -15,6 +15,9 @@
 * New-Item -ItemType Directory -Path C:\appd\dotNet_agent -Force
 * New-Item -ItemType Directory -Path C:\appd\machine_agent -Force
 
-# Install dotNet Agnet
+# Install .Net Agnet
 * install agent to C:\appd\dotNet_agent
 * install local data to C:\appd\dotNet_agent\data
+
+# Extract Machine Agent
+* extract zip to C:\appd\machine_agent

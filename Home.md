@@ -3,4 +3,7 @@
 * select blueprint Windows Server 2012 - share
 * add RDP service TCP/3389
 * add WEB service TCP/80 and TCP/443
-* publish application
+* publish and start application
+* press console
+* login as Appdynamics123
+* connect with remote Desktop (user=Administrator, pwd=AppDynamics123)

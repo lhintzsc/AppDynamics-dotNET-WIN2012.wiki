@@ -8,12 +8,19 @@
 * login as Appdynamics123
 * connect with remote Desktop (user=Administrator, pwd=AppDynamics123)
 
+# Prepare VM
+* install https://notepad-plus-plus.org
+* install https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer in C:\appd\tools
+* install https://docs.microsoft.com/en-us/sysinternals/downloads/procmon in C:\appd\tools
+
+
 # Download Files
 * Login to https://download.appdynamics.com/
 * Download .NET Agent - 64-bit windows (msi)
 * Download Machine Agent Bundle - 64-bit windows (zip)
 * New-Item -ItemType Directory -Path C:\appd\dotNet_agent -Force
 * New-Item -ItemType Directory -Path C:\appd\machine_agent -Force
+* New-Item -ItemType Directory -Path C:\appd\tools -Force
 
 # Install .Net Agnet
 * install agent to C:\appd\dotNet_agent

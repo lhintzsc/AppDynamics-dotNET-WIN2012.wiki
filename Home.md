@@ -32,3 +32,7 @@
 * ./InstallService.vbs
 * edit C:\appd\machine_agent\conf\controller-info.xml
 * edit C:\appd\machine_agent\monitors\analytics-agent\monitor.xml (set <enabled>true</enabled>)
+
+
+# Register Exe as service
+sc.exe create name binPath= "exe"
